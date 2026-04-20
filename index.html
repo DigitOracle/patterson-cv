@@ -1,0 +1,1143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sean R. Patterson — Curriculum Vitae</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  @media print { button { display: none !important; } }
+</style>
+<style>
+  :root {
+    --ink: #1a1d1a;
+    --ink-soft: #3d4339;
+    --sand: #f4efe6;
+    --sand-deep: #e8dfcc;
+    --moss: #4a5d3a;
+    --moss-deep: #2d3a24;
+    --terracotta: #b4613d;
+    --rule: #c9bfa8;
+    --paper: #faf7f0;
+    --serif: 'Fraunces', 'Times New Roman', serif;
+    --sans: 'Inter Tight', -apple-system, sans-serif;
+    --mono: 'JetBrains Mono', monospace;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--serif);
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.55;
+    font-size: 15px;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    background-image:
+      radial-gradient(circle at 20% 10%, rgba(74, 93, 58, 0.04) 0%, transparent 40%),
+      radial-gradient(circle at 80% 80%, rgba(180, 97, 61, 0.03) 0%, transparent 40%);
+  }
+
+  .page {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 60px 70px 80px;
+    background: var(--paper);
+  }
+
+  /* ———————— HEADER ———————— */
+  .masthead {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: end;
+    gap: 40px;
+    padding-bottom: 28px;
+    border-bottom: 1px solid var(--ink);
+    margin-bottom: 4px;
+  }
+
+  .masthead::after {
+    content: '';
+    display: block;
+    height: 2px;
+    background: var(--ink);
+    margin-top: 3px;
+    grid-column: 1 / -1;
+  }
+
+  .eyebrow {
+    font-family: var(--mono);
+    font-size: 10.5px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    margin-bottom: 18px;
+    display: flex;
+    gap: 16px;
+    align-items: center;
+  }
+
+  .eyebrow .dot {
+    width: 4px; height: 4px; border-radius: 50%;
+    background: var(--terracotta);
+    display: inline-block;
+  }
+
+  .name {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(48px, 7vw, 82px);
+    line-height: 0.92;
+    letter-spacing: -0.02em;
+    font-variation-settings: "opsz" 144;
+    color: var(--ink);
+  }
+
+  .role-line {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 20px;
+    color: var(--ink-soft);
+    margin-top: 14px;
+  }
+
+  .contact-block {
+    text-align: right;
+    font-family: var(--sans);
+    font-size: 11.5px;
+    line-height: 1.75;
+    color: var(--ink-soft);
+    letter-spacing: 0.01em;
+  }
+
+  .contact-block .label {
+    font-family: var(--mono);
+    font-size: 9px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--terracotta);
+    display: block;
+    margin-top: 8px;
+  }
+
+  .contact-block a {
+    color: var(--ink);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.2s;
+  }
+  .contact-block a:hover { border-color: var(--terracotta); }
+
+  /* ———————— SECTION HEADERS ———————— */
+  section { margin-top: 56px; }
+
+  .section-header {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 40px;
+    align-items: baseline;
+    margin-bottom: 32px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .section-num {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    color: var(--terracotta);
+    text-transform: uppercase;
+  }
+
+  .section-title {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 32px;
+    letter-spacing: -0.01em;
+    font-variation-settings: "opsz" 144;
+  }
+
+  .section-title em {
+    font-style: normal;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  /* ———————— SUMMARY ———————— */
+  .summary-grid {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 40px;
+  }
+
+  .summary-grid .sidenote {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    line-height: 1.8;
+    padding-top: 8px;
+  }
+
+  .summary-prose {
+    font-family: var(--serif);
+    font-size: 18.5px;
+    line-height: 1.6;
+    color: var(--ink);
+    font-weight: 400;
+    max-width: 62ch;
+  }
+
+  .summary-prose .lede {
+    font-size: 23px;
+    font-weight: 600;
+    color: var(--ink);
+    display: block;
+    margin-bottom: 18px;
+    line-height: 1.35;
+  }
+
+  .summary-prose p + p { margin-top: 14px; }
+
+  /* ———————— GEOGRAPHY ———————— */
+  .geo-wrap {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 40px;
+  }
+
+  .geo-intro {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    padding-top: 8px;
+    line-height: 1.8;
+  }
+
+  .geo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 36px;
+  }
+
+  .geo-region {
+    padding: 20px 0 0;
+    border-top: 2px solid var(--ink);
+    position: relative;
+  }
+
+  .geo-region::before {
+    content: attr(data-num);
+    position: absolute;
+    top: -13px;
+    background: var(--paper);
+    padding: 0 10px 0 0;
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    color: var(--terracotta);
+  }
+
+  .geo-region-name {
+    font-family: var(--serif);
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 3px;
+  }
+
+  .geo-region-flag {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    color: var(--ink-soft);
+    text-transform: uppercase;
+    margin-bottom: 14px;
+  }
+
+  .geo-cities {
+    list-style: none;
+  }
+
+  .geo-cities li {
+    font-family: var(--sans);
+    font-size: 13px;
+    padding: 5px 0;
+    color: var(--ink);
+    border-bottom: 1px dotted var(--rule);
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+  }
+
+  .geo-cities li:last-child { border-bottom: none; }
+
+  .geo-cities .city-years {
+    font-family: var(--mono);
+    font-size: 10px;
+    color: var(--ink-soft);
+    letter-spacing: 0.05em;
+  }
+
+  /* ———————— COMPETENCIES ———————— */
+  .comp-wrap {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 40px;
+  }
+
+  .comp-intro {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    padding-top: 8px;
+    line-height: 1.8;
+  }
+
+  .comp-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 28px;
+  }
+
+  .comp-cluster {
+    border-left: 2px solid var(--moss);
+    padding-left: 16px;
+  }
+
+  .comp-cluster h3 {
+    font-family: var(--serif);
+    font-size: 14.5px;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 8px;
+    letter-spacing: -0.01em;
+    line-height: 1.2;
+  }
+
+  .comp-cluster ul {
+    list-style: none;
+  }
+
+  .comp-cluster li {
+    font-family: var(--sans);
+    font-size: 12px;
+    color: var(--ink);
+    padding: 2px 0 2px 14px;
+    line-height: 1.4;
+    position: relative;
+  }
+
+  .comp-cluster li::before {
+    content: '•';
+    color: var(--terracotta);
+    position: absolute;
+    left: 0;
+    top: 2px;
+    font-size: 13px;
+    line-height: 1.4;
+  }
+
+  /* ———————— NOTABLE PROJECTS BAND ———————— */
+  .notable-wrap {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 40px;
+  }
+
+  .notable-intro {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    padding-top: 8px;
+    line-height: 1.8;
+  }
+
+  .notable-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    border-top: 2px solid var(--ink);
+    border-bottom: 2px solid var(--ink);
+  }
+
+  .notable-card {
+    padding: 20px 20px 20px 0;
+    border-right: 1px solid var(--rule);
+    position: relative;
+  }
+
+  .notable-card:nth-child(4n) { border-right: none; }
+  .notable-card:nth-child(n+5) { border-top: 1px solid var(--rule); }
+  .notable-card:not(:first-child):not(:nth-child(5)) { padding-left: 20px; }
+
+  .notable-tag {
+    font-family: var(--mono);
+    font-size: 9px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--terracotta);
+    margin-bottom: 8px;
+    display: block;
+  }
+
+  .notable-name {
+    font-family: var(--serif);
+    font-size: 15.5px;
+    font-weight: 500;
+    line-height: 1.2;
+    color: var(--ink);
+    margin-bottom: 6px;
+    letter-spacing: -0.01em;
+  }
+
+  .notable-meta {
+    font-family: var(--sans);
+    font-size: 11px;
+    color: var(--ink-soft);
+    line-height: 1.4;
+  }
+
+  .notable-meta .scale {
+    font-family: var(--mono);
+    font-size: 10px;
+    color: var(--moss);
+    display: block;
+    margin-top: 4px;
+    letter-spacing: 0.03em;
+  }
+
+  /* ———————— EXPERIENCE ———————— */
+  .experience-entry {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 40px;
+    padding: 32px 0;
+    border-bottom: 1px solid var(--rule);
+    position: relative;
+  }
+
+  .experience-entry:last-child { border-bottom: none; }
+
+  .experience-entry.current::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 38px;
+    width: 6px;
+    height: 6px;
+    background: var(--terracotta);
+    border-radius: 50%;
+    box-shadow: 0 0 0 4px rgba(180, 97, 61, 0.15);
+  }
+
+  .exp-dates {
+    font-family: var(--mono);
+    font-size: 10.5px;
+    letter-spacing: 0.1em;
+    color: var(--ink-soft);
+    text-transform: uppercase;
+    line-height: 1.8;
+    padding-top: 6px;
+  }
+
+  .exp-dates .current-tag {
+    display: inline-block;
+    background: var(--moss-deep);
+    color: var(--sand);
+    padding: 2px 8px;
+    border-radius: 2px;
+    font-size: 9px;
+    letter-spacing: 0.2em;
+    margin-top: 6px;
+  }
+
+  .exp-location {
+    display: block;
+    margin-top: 8px;
+    font-style: normal;
+    color: var(--terracotta);
+    font-size: 10px;
+  }
+
+  .exp-body {
+    max-width: 68ch;
+  }
+
+  .exp-role {
+    font-family: var(--serif);
+    font-size: 26px;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+    line-height: 1.15;
+    color: var(--ink);
+    margin-bottom: 4px;
+  }
+
+  .exp-firm {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 17px;
+    color: var(--ink);
+    margin-bottom: 16px;
+  }
+
+  .exp-firm .firm-type {
+    font-family: var(--mono);
+    font-size: 9.5px;
+    font-style: normal;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    margin-left: 10px;
+    padding-left: 10px;
+    border-left: 1px solid var(--rule);
+  }
+
+  .exp-narrative {
+    font-family: var(--serif);
+    font-size: 14.5px;
+    line-height: 1.65;
+    color: var(--ink-soft);
+    margin-bottom: 14px;
+  }
+
+  .exp-projects {
+    margin-top: 16px;
+  }
+
+  .exp-projects-label {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    color: var(--terracotta);
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .exp-projects-label::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--rule);
+  }
+
+  .project-list {
+    list-style: none;
+  }
+
+  .project-list li {
+    font-family: var(--sans);
+    font-size: 13px;
+    padding: 6px 0;
+    color: var(--ink);
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 16px;
+    align-items: baseline;
+    border-bottom: 1px dotted var(--rule);
+  }
+
+  .project-list li:last-child { border-bottom: none; }
+
+  .project-name {
+    font-weight: 500;
+  }
+
+  .project-meta {
+    font-family: var(--mono);
+    font-size: 10px;
+    color: var(--ink-soft);
+    letter-spacing: 0.05em;
+    white-space: nowrap;
+  }
+
+  /* ———————— COLOPHON / FOOTER ———————— */
+  .colophon {
+    margin-top: 80px;
+    padding-top: 30px;
+    border-top: 2px solid var(--ink);
+    display: grid;
+    grid-template-columns: 110px 1fr auto;
+    gap: 40px;
+    align-items: end;
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+
+  .colophon .mark {
+    font-family: var(--serif);
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    text-transform: none;
+    color: var(--ink);
+  }
+
+  /* ———————— DECORATIVE ———————— */
+  .ornament {
+    display: block;
+    margin: 0 auto;
+    width: 60px;
+    height: 12px;
+    opacity: 0.4;
+  }
+
+  @media (max-width: 800px) {
+    .page { padding: 30px 24px; }
+    .masthead, .summary-grid, .geo-wrap, .comp-wrap, .notable-wrap,
+    .section-header, .experience-entry, .colophon {
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+    .contact-block { text-align: left; }
+    .geo-grid, .comp-grid, .notable-strip { grid-template-columns: 1fr; }
+    .notable-card { border-right: none !important; border-bottom: 1px solid var(--rule); padding: 16px 0 !important; }
+    .name { font-size: 44px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <!-- ═══════════ MASTHEAD ═══════════ -->
+  <header class="masthead">
+    <div>
+      <h1 class="name">Sean R.<br>Patterson</h1>
+      <p class="role-line">Landscape Architect &nbsp;·&nbsp; Steward of the Land</p>
+    </div>
+    <div class="contact-block">
+      <span class="label">Correspondence</span>
+      seanrpatterson@gmail.com<br>
+      +971 50 250 4192
+      <span class="label">Residence</span>
+      Abu Dhabi, United Arab Emirates
+      <span class="label">Profile</span>
+      <a href="https://www.linkedin.com/in/sean-patterson-5363537/" target="_blank">linkedin.com/in/sean-patterson-5363537</a>
+      <span class="label">Nationality</span>
+      United Kingdom &nbsp;·&nbsp; United States
+    </div>
+  </header>
+
+  <!-- ═══════════ 01 — SUMMARY ═══════════ -->
+  <section>
+    <div class="section-header">
+      <span class="section-num">§ 01 — Profile</span>
+      <h2 class="section-title">On the <em>practice</em> of landscape architecture</h2>
+    </div>
+    <div class="summary-grid">
+      <aside class="sidenote">
+        Twenty-Five<br>Years<br>&nbsp;<br>Three<br>Regions<br>&nbsp;<br>Nine<br>Cities
+      </aside>
+      <div class="summary-prose">
+        <span class="lede">A senior landscape architect with twenty-five years of practice across the United States, the United Arab Emirates, and the Kingdom of Saudi Arabia — working with boutique studios and large multidisciplinary firms alike on projects that shape the public realm.</span>
+        <p>Currently serving as Technical Landscape Design Manager at Modon Real Estate in Abu Dhabi, where the Project Management Consultancy, Project Management Office, Lead Design Consultants, and on-site supervision teams route all landscape matters through this role for review, approval, and alignment with Modon standards.</p>
+        <p>Committed to maintaining existing landscapes and designing new ones that honour client intent and budgetary discipline, with sustainability pursued not as a certification chase but as the foundation of low-maintenance, low-irrigation design suited to the region. The role of the landscape architect is understood as that of a steward — advocating for public realm projects grounded in economic, ecological, and social sustainability.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ 02 — GEOGRAPHY ═══════════ -->
+  <section>
+    <div class="section-header">
+      <span class="section-num">§ 02 — Geographic Footprint</span>
+      <h2 class="section-title">Where the work <em>has happened</em></h2>
+    </div>
+    <div class="geo-wrap">
+      <aside class="geo-intro">
+        Three<br>Regions<br>&nbsp;<br>Nine<br>Cities<br>&nbsp;<br>Since<br>1998
+      </aside>
+      <div class="geo-grid">
+
+        <article class="geo-region" data-num="▲ Region 01">
+          <div class="geo-region-name">United Arab Emirates</div>
+          <div class="geo-region-flag">UAE · 2008 — Present</div>
+          <ul class="geo-cities">
+            <li><span>Abu Dhabi</span><span class="city-years">Current</span></li>
+            <li><span>Dubai</span><span class="city-years">2008–2022</span></li>
+          </ul>
+        </article>
+
+        <article class="geo-region" data-num="▲ Region 02">
+          <div class="geo-region-name">Saudi Arabia</div>
+          <div class="geo-region-flag">KSA · 2012 — 2024</div>
+          <ul class="geo-cities">
+            <li><span>Riyadh</span><span class="city-years">2012–24</span></li>
+            <li><span>Jazan</span><span class="city-years">2021–22</span></li>
+            <li><span>Al Khobar</span><span class="city-years">2018–19</span></li>
+          </ul>
+        </article>
+
+        <article class="geo-region" data-num="▲ Region 03">
+          <div class="geo-region-name">Florida, U.S.A.</div>
+          <div class="geo-region-flag">USA · 1998 — 2008</div>
+          <ul class="geo-cities">
+            <li><span>Naples</span><span class="city-years">1998–2006</span></li>
+            <li><span>Deerfield Beach</span><span class="city-years">2006–07</span></li>
+            <li><span>Hollywood</span><span class="city-years">2007–08</span></li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ 03 — CORE COMPETENCIES ═══════════ -->
+  <section>
+    <div class="section-header">
+      <span class="section-num">§ 03 — Core Competencies</span>
+      <h2 class="section-title">Disciplines, <em>delivery & authority</em></h2>
+    </div>
+    <div class="comp-wrap">
+      <aside class="comp-intro">
+        Design<br>Delivery<br>Region<br>Leadership
+      </aside>
+      <div class="comp-grid">
+
+        <div class="comp-cluster">
+          <h3>Design</h3>
+          <ul>
+            <li>Public realm & urban design</li>
+            <li>Streetscape & parks</li>
+            <li>Master planning</li>
+            <li>Hardscape & softscape</li>
+          </ul>
+        </div>
+
+        <div class="comp-cluster">
+          <h3>Delivery</h3>
+          <ul>
+            <li>Concept to tender documentation</li>
+            <li>Construction supervision</li>
+            <li>Shop-drawing & RFI review</li>
+            <li>Cost monitoring</li>
+          </ul>
+        </div>
+
+        <div class="comp-cluster">
+          <h3>Regional Standards</h3>
+          <ul>
+            <li>Estidama (UAE)</li>
+            <li>Green Riyadh guidelines</li>
+            <li>Royal Commission (KSA)</li>
+            <li>GCC arid-climate planting</li>
+          </ul>
+        </div>
+
+        <div class="comp-cluster">
+          <h3>Leadership</h3>
+          <ul>
+            <li>Client-side technical authority</li>
+            <li>Design team management</li>
+            <li>Multi-disciplinary coordination</li>
+            <li>Client management</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ 04 — NOTABLE PROJECTS ═══════════ -->
+  <section>
+    <div class="section-header">
+      <span class="section-num">§ 04 — Notable Projects</span>
+      <h2 class="section-title">Selected <em>flagship work</em></h2>
+    </div>
+    <div class="notable-wrap">
+      <aside class="notable-intro">
+        At-a-Glance<br>&nbsp;<br>Highlights<br>&nbsp;<br>Full<br>Chronology<br>Follows
+      </aside>
+      <div class="notable-strip">
+
+        <article class="notable-card">
+          <span class="notable-tag">● Vision 2030 · Riyadh, KSA</span>
+          <div class="notable-name">Green Riyadh Programme</div>
+          <div class="notable-meta">One of the world's largest urban afforestation projects — 7.5 million trees across 120 neighbourhoods. Technical Advisor to the PMO, contributing to design guidelines and Neighbourhood Zone 2 management.<span class="scale">AED 40Bn · 545 km²</span></div>
+        </article>
+
+        <article class="notable-card">
+          <span class="notable-tag">● Ghadan 21 · Abu Dhabi</span>
+          <div class="notable-name">Al Fay Park, Reem Island</div>
+          <div class="notable-meta">Middle East's first urban biodiversity park — 2,000 native trees including the Ghaf, 40% less water than traditional parks, a forest-like ecosystem 10°C cooler than the surrounding city.<span class="scale">AED 40M · 27,500 sqm</span></div>
+        </article>
+
+        <article class="notable-card">
+          <span class="notable-tag">● Emaar Flagship · Dubai</span>
+          <div class="notable-name">Dubai Creek Harbour — Island District, Phase 1</div>
+          <div class="notable-meta">Boulevard and marina overlooking Dubai Creek and Ras Al Khor Wildlife Sanctuary; retail, entertainment and residential. Construction supervision of all public realm elements.<span class="scale">AED 600M · 500,000 sqm</span></div>
+        </article>
+
+        <article class="notable-card">
+          <span class="notable-tag">● Modon · Abu Dhabi</span>
+          <div class="notable-name">Mina Zayed Fisherman's Wharf</div>
+          <div class="notable-meta">Revitalisation of one of Abu Dhabi's most historic waterfront landmarks — fish market, plant and pet souqs, fruit & vegetable market, meat market, main souq, and F&B units on marine piles.<span class="scale">AED 500M · 3,000,000 sqm</span></div>
+        </article>
+
+        <article class="notable-card">
+          <span class="notable-tag">● Modon · Hudayriyat Island</span>
+          <div class="notable-name">Al Naseem Community</div>
+          <div class="notable-meta">Freehold luxury villa community at the base of Nawayef Hill — Californian and Art Nouveau façades, landscaped plots, beachfront lifestyle on one of Abu Dhabi's most sought-after islands.<span class="scale">AED 2.5Bn · 450,000 sqm</span></div>
+        </article>
+
+        <article class="notable-card">
+          <span class="notable-tag">● Modon · Hudayriyat Island</span>
+          <div class="notable-name">Nawayef Hills</div>
+          <div class="notable-meta">Elevated luxury enclave rising to 60m above sea level — ultra-luxury 3 to 8-bedroom villas and mansions across East and West Hills with sweeping views of the Arabian Gulf and Abu Dhabi skyline.<span class="scale">AED 5Bn · 800,000 sqm</span></div>
+        </article>
+
+        <article class="notable-card">
+          <span class="notable-tag">● Modon · Hudayriyat Island</span>
+          <div class="notable-name">Bashayer Villas</div>
+          <div class="notable-meta">European-inspired gated waterfront community of 157 villas and 330 apartments with a 3.5km waterfront promenade — Modon's first waterfront residential development on the island.<span class="scale">AED 3Bn · 350,000 sqm</span></div>
+        </article>
+
+        <article class="notable-card">
+          <span class="notable-tag">● Saudi Aramco · Eastern Province</span>
+          <div class="notable-name">King Salman Energy Park (SPARK)</div>
+          <div class="notable-meta">Phase 1 public realm for Saudi Aramco's energy city megaproject — the world's first industrial city to receive LEED Silver certification, supporting Vision 2030 and the IKTVA programme.<span class="scale">AED 6Bn · 50,000,000 sqm</span></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ 05 — EXPERIENCE ═══════════ -->
+  <section>
+    <div class="section-header">
+      <span class="section-num">§ 05 — Professional Experience</span>
+      <h2 class="section-title">A <em>chronology</em> of work</h2>
+    </div>
+
+    <!-- MODON -->
+    <article class="experience-entry current">
+      <div class="exp-dates">
+        2024 —<br>Present
+        <span class="exp-location">Abu Dhabi · UAE</span>
+        <span class="current-tag">Current</span>
+      </div>
+      <div class="exp-body">
+        <h3 class="exp-role">Technical Landscape Design Manager</h3>
+        <p class="exp-firm">Modon Real Estate <span class="firm-type">Client-Side · Developer</span></p>
+        <p class="exp-narrative">Single point of technical authority for landscape design across Modon's development portfolio. The Project Management Consultancy (PMC), Project Management Office (PMO), Lead Design Consultants (LDC), and site supervision teams all route landscape submittals, design decisions, and RFIs through this role for review, approval, and alignment with Modon standards. No direct line reports; functional authority across the delivery ecosystem.</p>
+        <div class="exp-projects">
+          <div class="exp-projects-label">Selected Projects</div>
+          <ul class="project-list">
+            <li><span class="project-name">Mina Zayed Fisherman's Wharf</span><span class="project-meta">Abu Dhabi · 3M sqm</span></li>
+            <li><span class="project-name">Bashayer Villas, Hudayriyat Island</span><span class="project-meta">AED 3Bn · Sellout in a Day</span></li>
+            <li><span class="project-name">Nawayef Hills, Hudayriyat Island</span><span class="project-meta">Elevated Luxury · Villas from AED 7M</span></li>
+            <li><span class="project-name">Al Naseem Community, Hudayriyat Island</span><span class="project-meta">Freehold · Villas from AED 7.8M</span></li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- CRACKNELL -->
+    <article class="experience-entry">
+      <div class="exp-dates">
+        Feb 2022 —<br>2024
+        <span class="exp-location">Riyadh &amp; Abu Dhabi</span>
+      </div>
+      <div class="exp-body">
+        <h3 class="exp-role">Senior Associate Landscape Architect</h3>
+        <p class="exp-firm">Cracknell LLC <span class="firm-type">Consultant · Landscape &amp; Urban Design</span></p>
+        <p class="exp-narrative">Assigned initially to the Green Riyadh Program in the Kingdom of Saudi Arabia, where Cracknell served as Technical Advisor to the PMO (Egis). Contributed to the Green Riyadh Design Guidelines, managed Neighbourhood Zone 2, and reviewed consultant package submissions against programme goals. Subsequently transferred to the Cracknell Abu Dhabi studio, overseeing the execution of landscape design projects from concept through tender documentation.</p>
+        <div class="exp-projects">
+          <div class="exp-projects-label">Selected Projects</div>
+          <ul class="project-list">
+            <li><span class="project-name">Green Riyadh Programme — Neighbourhood Zone 2</span><span class="project-meta">Riyadh, KSA · 2022</span></li>
+            <li><span class="project-name">Al Zeina Beach Refurbishment Concept</span><span class="project-meta">Abu Dhabi, UAE · 2023</span></li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- PARSONS JAZAN -->
+    <article class="experience-entry">
+      <div class="exp-dates">
+        Jan 2021 —<br>Jan 2022
+        <span class="exp-location">Jazan · KSA</span>
+      </div>
+      <div class="exp-body">
+        <h3 class="exp-role">Principal Landscape Architect</h3>
+        <p class="exp-firm">Saudi Arabian Parsons Ltd. <span class="firm-type">Consultant · Multidisciplinary</span></p>
+        <p class="exp-narrative">Established the landscape section of the technical team on the Jazan City for Primary and Downstream Industries (JCPDI) programme — part of Saudi Vision 2030, the National Transformation Program, and the Industrial Development &amp; Logistics Program. Directed the project's public realm design vision and reviewed all consultant and contractor package submissions against Royal Commission for Yanbu &amp; Jubail standards.</p>
+        <div class="exp-projects">
+          <div class="exp-projects-label">Selected Projects</div>
+          <ul class="project-list">
+            <li><span class="project-name">Jazan City for Primary &amp; Downstream Industries</span><span class="project-meta">KSA · Vision 2030</span></li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- PARSONS DUBAI 2017–2020 -->
+    <article class="experience-entry">
+      <div class="exp-dates">
+        Jan 2017 —<br>Dec 2020
+        <span class="exp-location">Dubai · UAE</span>
+      </div>
+      <div class="exp-body">
+        <h3 class="exp-role">Landscape Design Manager</h3>
+        <p class="exp-firm">Parsons Overseas Ltd. <span class="firm-type">Consultant · Multidisciplinary</span></p>
+        <p class="exp-narrative">Promoted to oversee multiple concurrent projects, assign senior design staff, safeguard the integrity and quality of intended designs, and monitor construction costs against project budgets. Responsible for construction supervision of all public realm elements: hardscape, softscape, landscape lighting, secondary irrigation, and public artwork.</p>
+        <div class="exp-projects">
+          <div class="exp-projects-label">Selected Projects</div>
+          <ul class="project-list">
+            <li><span class="project-name">Reem Forest Park — Ghadan 21 Initiative</span><span class="project-meta">Abu Dhabi · AED 40M</span></li>
+            <li><span class="project-name">Dubai Creek Harbour — Island District Phase 1</span><span class="project-meta">Dubai · AED 600M</span></li>
+            <li><span class="project-name">Energy Industrial City (SPARK) — Phase 1</span><span class="project-meta">Al Khobar, KSA</span></li>
+            <li><span class="project-name">Qiddiya Project — Visitor Centre</span><span class="project-meta">Riyadh, KSA</span></li>
+            <li><span class="project-name">Town Square Dubai — Streetscape</span><span class="project-meta">Dubai</span></li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- PARSONS DUBAI 2015–2017 -->
+    <article class="experience-entry">
+      <div class="exp-dates">
+        Jan 2015 —<br>Jan 2017
+        <span class="exp-location">Dubai · UAE</span>
+      </div>
+      <div class="exp-body">
+        <h3 class="exp-role">Senior Landscape Architect / Urban Designer</h3>
+        <p class="exp-firm">Parsons Overseas Ltd. <span class="firm-type">Consultant · Multidisciplinary</span></p>
+        <p class="exp-narrative">Rejoined Parsons in support of the Master Planning team, with primary responsibility as Landscape Coordinator for a major UAE developer across several projects in various stages of design and construction. Coordinated with the client, client consultants, on-site contractors, and internal Parsons disciplines to achieve an integrated design approach.</p>
+        <div class="exp-projects">
+          <div class="exp-projects-label">Selected Projects</div>
+          <ul class="project-list">
+            <li><span class="project-name">Reem Mira Phase I &amp; II</span><span class="project-meta">Dubai</span></li>
+            <li><span class="project-name">Arabian Ranches II</span><span class="project-meta">Dubai</span></li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- RIVAARCH -->
+    <article class="experience-entry">
+      <div class="exp-dates">
+        Sep 2013 —<br>Dec 2014
+        <span class="exp-location">Dubai · UAE</span>
+      </div>
+      <div class="exp-body">
+        <h3 class="exp-role">Senior Landscape Architect</h3>
+        <p class="exp-firm">RivaArch <span class="firm-type">Consultant · Theme Park Specialist</span></p>
+        <p class="exp-narrative">Engaged by a major UAE developer on theme-park delivery in Dubai. Worked in close coordination with RivaArch's California sister office (Riva Creative) on the landscape design of a Bollywood-themed park, ensuring themed fidelity while adapting hardscape and softscape to the Middle Eastern climate. Coordinated landscape and infrastructure with MEP, civil engineering, and interior/exterior architectural teams.</p>
+        <div class="exp-projects">
+          <div class="exp-projects-label">Selected Projects</div>
+          <ul class="project-list">
+            <li><span class="project-name">Dubai Parks &amp; Resorts — Bollywood Park</span><span class="project-meta">Dubai · 2013–14</span></li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- PARSONS RIYADH 2012 -->
+    <article class="experience-entry">
+      <div class="exp-dates">
+        Jul 2012 —<br>Aug 2013
+        <span class="exp-location">Riyadh · KSA</span>
+      </div>
+      <div class="exp-body">
+        <h3 class="exp-role">Landscape Design Manager</h3>
+        <p class="exp-firm">Saudi Arabian Parsons Ltd. <span class="firm-type">Consultant · Ministry Programme</span></p>
+        <p class="exp-narrative">Joined Parsons as Senior Landscape Architect on the Ministry of Housing Program and was quickly elevated to Landscape Design Manager. Led the landscape team across 11 sites throughout the Kingdom — from conceptual streetscape, apartment courtyard landscape, and Parks &amp; Open Space Network design through to tender documentation — in close coordination with engineering and architectural teams.</p>
+        <div class="exp-projects">
+          <div class="exp-projects-label">Selected Projects</div>
+          <ul class="project-list">
+            <li><span class="project-name">Ministry of Housing — Large-Scale Residential Subdivisions</span><span class="project-meta">11 sites · Kingdom-wide</span></li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- AE7 -->
+    <article class="experience-entry">
+      <div class="exp-dates">
+        Apr 2010 —<br>Apr 2012
+        <span class="exp-location">Dubai · UAE</span>
+      </div>
+      <div class="exp-body">
+        <h3 class="exp-role">Senior Landscape Architect</h3>
+        <p class="exp-firm">AE7 <span class="firm-type">Consultant · Destination Development</span></p>
+        <p class="exp-narrative">Sole Landscape Architect at a close-knit startup multidisciplinary firm focused on destination development for high-end MENA developers. Managed a small team of CAD operators and graphic designers on deliverables ranging from concept through construction documentation, and from contractor shop-drawing review through construction observation.</p>
+        <div class="exp-projects">
+          <div class="exp-projects-label">Selected Projects</div>
+          <ul class="project-list">
+            <li><span class="project-name">Family Park — Abu Dhabi Corniche</span><span class="project-meta">245,000 sqm · USD 800M</span></li>
+            <li><span class="project-name">Khalifa Park Redesign</span><span class="project-meta">38 ha · USD 425M</span></li>
+            <li><span class="project-name">Residential Subdivision Development [Confidential]</span><span class="project-meta">900 ha · USD 10Bn</span></li>
+            <li><span class="project-name">Private Beach Club [Confidential]</span><span class="project-meta">Dubai · USD 122M</span></li>
+            <li><span class="project-name">City Block Redevelopment</span><span class="project-meta">Dubai · USD 139M</span></li>
+            <li><span class="project-name">City Expansion [Confidential]</span><span class="project-meta">MENA · USD 118M</span></li>
+            <li><span class="project-name">W10 Corniche Park</span><span class="project-meta">Abu Dhabi · USD 68M</span></li>
+            <li><span class="project-name">Gateway Streetscape Design</span><span class="project-meta">Abu Dhabi · USD 30M</span></li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- FREELANCE DUBAI -->
+    <article class="experience-entry">
+      <div class="exp-dates">
+        Nov 2009 —<br>Feb 2010
+        <span class="exp-location">Dubai · UAE</span>
+      </div>
+      <div class="exp-body">
+        <h3 class="exp-role">Freelance Landscape Architect</h3>
+        <p class="exp-firm">Private Practice <span class="firm-type">Independent</span></p>
+        <p class="exp-narrative">Engaged by the owner of a Dubai construction management company on three villas at Palm Jumeirah. Responsible for softscape and minor landscape structure design, plant and material selection, and close construction observation alongside the design-build contractor.</p>
+      </div>
+    </article>
+
+    <!-- BURT HILL -->
+    <article class="experience-entry">
+      <div class="exp-dates">
+        Aug 2008 —<br>Oct 2009
+        <span class="exp-location">Dubai · UAE</span>
+      </div>
+      <div class="exp-body">
+        <h3 class="exp-role">Senior Landscape Architect</h3>
+        <p class="exp-firm">Burt Hill Kosar Rittelmann Associates <span class="firm-type">Consultant · Acquired by Stantec</span></p>
+        <p class="exp-narrative">Attached to the Planning team at an award-winning international multidisciplinary firm, contributing to concept master planning of several large-scale projects ranging from hospital communities to destination developments. Worked closely with visualisers on renderings of concept designs, and periodically supported the Landscape team on construction documentation preparation and quality-control review.</p>
+        <div class="exp-projects">
+          <div class="exp-projects-label">Selected Projects</div>
+          <ul class="project-list">
+            <li><span class="project-name">Mafraq Hospital Masterplan</span><span class="project-meta">Abu Dhabi</span></li>
+            <li><span class="project-name">Tawam Hospital Masterplan</span><span class="project-meta">Al Ain · 80 ha · USD 3.3Bn</span></li>
+            <li><span class="project-name">Private Desert Resort</span><span class="project-meta">MENA · 50 ha · USD 110M</span></li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- WITKIN HULTS -->
+    <article class="experience-entry">
+      <div class="exp-dates">
+        Oct 2007 —<br>Jan 2008
+        <span class="exp-location">Hollywood · FL · USA</span>
+      </div>
+      <div class="exp-body">
+        <h3 class="exp-role">Landscape Architect</h3>
+        <p class="exp-firm">Witkin Hults Design Group <span class="firm-type">Boutique Practice</span></p>
+        <p class="exp-narrative">Small Florida landscape architectural practice. Responsible for site landscape design concept, site plan documentation for municipality review and approval, and tender documentation covering hardscape, softscape, irrigation, and lighting plans with associated details.</p>
+      </div>
+    </article>
+
+    <!-- M.T. SCHALE -->
+    <article class="experience-entry">
+      <div class="exp-dates">
+        Aug 2006 —<br>Oct 2007
+        <span class="exp-location">Deerfield Beach · FL</span>
+      </div>
+      <div class="exp-body">
+        <h3 class="exp-role">Landscape Architect</h3>
+        <p class="exp-firm">M.T. Schale Landscape Architects &amp; Associates <span class="firm-type">Boutique Practice</span></p>
+        <p class="exp-narrative">Focused on large-scale residential community landscape and resident facilities design. Tasked with entry features, recreational facilities, community clubhouses and swimming pools, streetscape and perimeter landscape design, and residential model unit softscape and hardscape design. Also performed site visits to document existing conditions and vegetation in preparation for site design.</p>
+      </div>
+    </article>
+
+    <!-- FREELANCE ORLANDO -->
+    <article class="experience-entry">
+      <div class="exp-dates">
+        Feb 2006 —<br>Aug 2006
+        <span class="exp-location">Orlando · FL · USA</span>
+      </div>
+      <div class="exp-body">
+        <h3 class="exp-role">Freelance Landscape Architect</h3>
+        <p class="exp-firm">Private Practice <span class="firm-type">Independent</span></p>
+        <p class="exp-narrative">Designed and drafted remotely for previous employers on single-family hardscape, softscape, irrigation, and lighting plans — including swimming pools, motor courts, courtyards, fountains, and garden design.</p>
+      </div>
+    </article>
+
+    <!-- J ROLAND LIEBER -->
+    <article class="experience-entry">
+      <div class="exp-dates">
+        Jan 2004 —<br>Feb 2006
+        <span class="exp-location">Naples · FL · USA</span>
+      </div>
+      <div class="exp-body">
+        <h3 class="exp-role">Landscape Architect</h3>
+        <p class="exp-firm">J. Roland Lieber Landscape Architects <span class="firm-type">Award-Winning Boutique</span></p>
+        <p class="exp-narrative">Award-winning firm specialising in single-family residential landscape design. Performed site visits and data gathering for design analysis, concept landscape design, hand rendering, and presentation to the client. Prepared schematic and construction documentation; for contracted commercial site plans, handled design document preparation for jurisdiction and municipal review.</p>
+      </div>
+    </article>
+
+    <!-- ALD -->
+    <article class="experience-entry">
+      <div class="exp-dates">
+        Jun 1998 —<br>Dec 2003
+        <span class="exp-location">Naples · FL · USA</span>
+      </div>
+      <div class="exp-body">
+        <h3 class="exp-role">Entry-Level Landscape Architect</h3>
+        <p class="exp-firm">Architectural Land Design <span class="firm-type">Small Boutique</span></p>
+        <p class="exp-narrative">Small Naples firm specialising in single-family residences and small-scale commercial sites. Designed bespoke residences in exclusive neighbourhoods with an eye to client expectations and jurisdictional association regulations, and prepared code-compliant commercial site drawings for county and municipal review.</p>
+      </div>
+    </article>
+
+  </section>
+
+  <!-- ═══════════ 06 — EDUCATION ═══════════ -->
+  <section>
+    <div class="section-header">
+      <span class="section-num">§ 06 — Education</span>
+      <h2 class="section-title">Formal <em>training</em></h2>
+    </div>
+    <div class="experience-entry" style="border-bottom:none;padding:0;">
+      <div class="exp-dates">1995 — 1998<br><span class="exp-location">Amherst · MA</span></div>
+      <div class="exp-body">
+        <h3 class="exp-role">Bachelor of Science, Landscape Architecture &amp; Regional Planning</h3>
+        <p class="exp-firm">University of Massachusetts, Amherst</p>
+      </div>
+    </div>
+    <div class="experience-entry" style="padding-top:20px;border-bottom:none;">
+      <div class="exp-dates">1992 — 1995<br><span class="exp-location">Cape Cod · MA</span></div>
+      <div class="exp-body">
+        <h3 class="exp-role">Associate of Arts</h3>
+        <p class="exp-firm">Cape Cod Community College <span class="firm-type">Phi Theta Kappa · Alpha Upsilon Mu</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ COLOPHON ═══════════ -->
+  <footer class="colophon">
+    <span>§ Colophon</span>
+    <span>Set in Fraunces &amp; Inter Tight · Printed in Abu Dhabi · MMXXVI</span>
+    <span class="mark">S · R · P</span>
+  </footer>
+
+</div>
+
+<button onclick="window.print()"
+  style="position:fixed;bottom:24px;right:24px;z-index:1000;
+         padding:12px 20px;background:#1a1d1a;color:#faf7f0;
+         border:none;border-radius:2px;cursor:pointer;
+         font-family:'Inter Tight',sans-serif;font-size:12px;
+         letter-spacing:0.1em;text-transform:uppercase;
+         box-shadow:0 4px 12px rgba(0,0,0,0.15);">
+  Download PDF
+</button>
+
+</body>
+</html>
